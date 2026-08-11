@@ -1,0 +1,640 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Villa Park - OTT Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar" id="navbar">
+
+        <a href="#home" class="logo">Villa Park</a>
+
+        <nav class="nav-menu">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#tv-shows" class="nav-link">TV Shows</a>
+            <a href="#movies" class="nav-link">Movies</a>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </button>
+
+    </header>
+
+
+    <!-- ================= HOME ================= -->
+
+    <section id="home" class="home-section">
+
+        <div class="home-slider">
+
+            <!-- Slide 1 -->
+            <div class="home-slide active"
+                style="background-image: url('cars.jpg');">
+
+                <div class="slide-overlay"></div>
+
+                <div class="slide-content">
+
+                    <h1>Cars</h1>
+
+                    <p class="slide-meta">
+                        Family <span>|</span> Comedy
+                    </p>
+
+                    <p class="slide-description">
+                        After the race at the Piston Cup Championship ends
+                        in a three-way tie-breaker, rookie Lightning McQueen
+                        is desperate to make it to the winning position.
+                    </p>
+
+                    <a href="https://youtu.be/2LeOH9AGJQM?si=WGkTX7vaAwjFHk7J"       target="_blank" class="watch-button">
+                        Watch Trailer
+                    </a>
+
+                </div>
+            </div>
+
+
+            <!-- Slide 2 -->
+             <div class="home-slide"
+     style="background-image: url('heidi.jpg');">
+
+                <div class="slide-overlay"></div>
+
+                <div class="slide-content">
+
+                    <h1>Heidi</h1>
+
+                    <p class="slide-meta">
+                        Family <span>|</span> Adventure
+                    </p>
+
+                    <p class="slide-description">
+                        An orphan named Heidi moves to the Swiss Alps
+                        to live with her elderly grandfather. Despite
+                        his reputation as a recluse, he grows to love
+                        and care for her.
+                    </p>
+
+                    <a href="https://youtu.be/XzZzzpWw-Po?si=5jj3YEBOCXg3kL9b"
+                        target="_blank"
+                        class="watch-button">
+                        Watch Trailer
+                    </a>
+
+                </div>
+            </div>
+
+
+            <!-- Slide 3 -->
+            <div class="home-slide"
+                style="background-image: url('panda.jpg');">
+
+                <div class="slide-overlay"></div>
+
+                <div class="slide-content">
+
+                    <h1>Kung Fu Panda</h1>
+
+                    <p class="slide-meta">
+                        Family <span>|</span> Comedy
+                    </p>
+
+                    <p class="slide-description">
+                        When Po the Panda gets selected as the Dragon
+                        Warrior, he must train alongside the Furious Five
+                        to protect the Valley of Peace.
+                    </p>
+
+                    <a href="https://youtu.be/PXi3Mv6KMzY?si=X2RGI0QSj8W6VVY0" target="_blank"  class="watch-button">
+                        Watch Trailer
+                    </a>
+
+                </div>
+            </div>
+
+
+            <!-- Slide 4 -->
+            <div class="home-slide"
+                style="background-image: url('spidey.jpg');">
+
+                <div class="slide-overlay"></div>
+
+                <div class="slide-content">
+
+                    <h1>
+                        Spider-Man:
+                        <br>
+                        Brand New Day
+                    </h1>
+
+                    <p class="slide-meta">
+                        Adventure <span>|</span> Sci-Fi
+                    </p>
+
+                    <p class="slide-description">
+                        Peter Parker devotes his life to protecting New
+                        York City as Spider-Man. But a strange new pattern
+                        of crimes brings a powerful new threat.
+                    </p>
+
+                    <a href="https://youtu.be/62bIsvRcPv0?si=DuzyIdJpEvWxr0qx" target="_blank" class="watch-button">
+                        Watch Trailer
+                    </a>
+
+                </div>
+            </div>
+
+
+            <!-- Slider arrows -->
+
+            <div class="slider-controls">
+
+                <button id="prevSlide" class="slider-arrow">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <button id="nextSlide" class="slider-arrow">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+
+            </div>
+
+            <!-- Slider dots -->
+
+            <div class="slider-dots" id="sliderDots"></div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= TV SHOWS ================= -->
+
+    <section id="tv-shows" class="content-section tv-section">
+
+        <div class="section-background"></div>
+
+        <div class="section-content">
+
+            <div class="media-details">
+
+                <h2 class="media-title">
+                    Breaking Bad
+                </h2>
+
+                <p class="media-season">
+                    Season 1
+                </p>
+
+                <div class="rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+
+                <p class="media-meta">
+                    Crime <span>|</span>
+                    Drama <span>|</span>
+                    Thriller
+                </p>
+
+                <div class="media-actions">
+
+                    <a href="https://youtu.be/HhesaQXLuRY?si=z9WlXYojdZEUjVbY"
+                        target="_blank"
+                        class="play-button">
+
+                        <i class="fas fa-play"></i>
+
+                    </a>
+
+                    <button class="add-button">
+                        <i class="fas fa-plus"></i>
+                    </button>
+
+                </div>
+
+                <p class="media-description">
+                    Walter White, a chemistry teacher, discovers that
+                    he has cancer and decides to get into the meth-making
+                    business to repay his medical debts. His priorities
+                    begin to change when he partners with Jesse.
+                </p>
+
+            </div>
+
+
+            <!-- TV SHOW CARDS -->
+
+            <div class="tv-list">
+
+                <div class="tv-card active">
+                    <img src="breaking bad.jpg" alt="Breaking Bad">
+                    <span>Breaking Bad</span>
+                </div>
+
+                <div class="tv-card">
+                    <img src="loki.jpg" alt="Loki">
+                    <span>Loki</span>
+                </div>
+
+                <div class="tv-card">
+                    <img src="theboys.jpg" alt="The Boys">
+                    <span>The Boys</span>
+                </div>
+
+                <div class="tv-card">
+                    <img src="peaky.jpg" alt="Peaky Blinders">
+                    <span>Peaky Blinders</span>
+                </div>
+
+                <div class="tv-card">
+                    <img src="lost.jpg" alt="Lost">
+                    <span>Lost</span>
+                </div>
+
+                <div class="tv-card">
+                    <img src="banshee.jpg" alt="Banshee">
+                    <span>Banshee</span>
+                </div>
+
+                <div class="tv-card">
+                    <img src="got.jpg" alt="Game Of Thrones">
+                    <span>Game Of Thrones</span>
+                </div>
+                
+
+                
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= MOVIES ================= -->
+
+    <section id="movies" class="content-section movies-section">
+
+        <div class="section-content">
+
+            <div class="media-details">
+
+                <h2 class="media-title">
+                    Titanic
+                </h2>
+
+                <div class="rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+
+                <p class="media-meta">
+                    Romance <span>|</span>
+                    Adventure
+                </p>
+
+                <div class="media-actions">
+
+                    <a href="https://youtu.be/kVrqfYjkTdQ?si=IvdZL4jWtjGsibpC"
+                        target="_blank"
+                        class="play-button">
+
+                        <i class="fas fa-play"></i>
+
+                    </a>
+
+                    <button class="add-button">
+                        <i class="fas fa-plus"></i>
+                    </button>
+
+                </div>
+
+                <p class="media-description">
+                    Rose, who is being forced to marry a wealthy man,
+                    falls in love with Jack, a talented artist, aboard
+                    the unsinkable Titanic. Unfortunately, the ship
+                    hits an iceberg, endangering their lives.
+                </p>
+
+            </div>
+
+
+            <!-- MOVIE CARDS -->
+
+            <div class="movie-list">
+
+                <div class="movie-card active">
+                    <img src="titanic.jpg" alt="Titanic">
+                    <span>Titanic</span>
+                </div>
+
+                <div class="movie-card">
+                    <img src="nowayhome.jpg" alt="Spider-Man No Way Home">
+                    <span>
+                        Spider-Man
+                        <br>
+                        No Way Home
+                    </span>
+                </div>
+
+                <div class="movie-card">
+                    <img src="homealone.jpg" alt="Home Alone">
+                    <span>Home Alone</span>
+                </div>
+
+                <div class="movie-card">
+                    <img src="shawshank.jpg" alt="Shawshank Redemption">
+                    <span>
+                        Shawshank
+                        <br>
+                        Redemption
+                    </span>
+                </div>
+
+                <div class="movie-card">
+                    <img src="thedark.jpg" alt="The Dark Knight">
+                    <span>The Dark Knight</span>
+                </div>
+
+                <div class="movie-card">
+                    <img src="f1.jpg" alt="F1">
+                    <span>F1</span>
+                </div>
+
+                <div class="movie-card">
+                    <img src="baby.jpg" alt="Baby Driver">
+                    <span>Baby Driver</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="site-footer">
+
+    <div class="footer-links">
+        <h3>Quick Links</h3>
+
+        <a href="#home">Home</a>
+        <a href="#tv-shows">TV Shows</a>
+        <a href="#movies">Movies</a>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Villa Park. All rights reserved.</p>
+    </div>
+
+</footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+        /* ================= HOME SLIDER ================= */
+
+        const slides = document.querySelectorAll(".home-slide");
+        const nextButton = document.getElementById("nextSlide");
+        const prevButton = document.getElementById("prevSlide");
+        const dotsContainer = document.getElementById("sliderDots");
+
+        let currentSlide = 0;
+        let autoSlide;
+
+
+        /* Create dots */
+
+        slides.forEach((_, index) => {
+
+            const dot = document.createElement("button");
+
+            dot.classList.add("slider-dot");
+
+            if (index === 0) {
+                dot.classList.add("active");
+            }
+
+            dot.addEventListener("click", () => {
+                showSlide(index);
+                resetAutoSlide();
+            });
+
+            dotsContainer.appendChild(dot);
+
+        });
+
+
+        const dots = document.querySelectorAll(".slider-dot");
+
+
+        function showSlide(index) {
+
+            slides.forEach(slide => {
+                slide.classList.remove("active");
+            });
+
+            dots.forEach(dot => {
+                dot.classList.remove("active");
+            });
+
+            currentSlide =
+                (index + slides.length) % slides.length;
+
+            slides[currentSlide].classList.add("active");
+            dots[currentSlide].classList.add("active");
+
+        }
+
+
+        function nextSlide() {
+
+            showSlide(currentSlide + 1);
+
+        }
+
+
+        function previousSlide() {
+
+            showSlide(currentSlide - 1);
+
+        }
+
+
+        nextButton.addEventListener("click", () => {
+
+            nextSlide();
+            resetAutoSlide();
+
+        });
+
+
+        prevButton.addEventListener("click", () => {
+
+            previousSlide();
+            resetAutoSlide();
+
+        });
+
+
+        function startAutoSlide() {
+
+            autoSlide = setInterval(nextSlide, 6000);
+
+        }
+
+
+        function resetAutoSlide() {
+
+            clearInterval(autoSlide);
+            startAutoSlide();
+
+        }
+
+
+        startAutoSlide();
+
+
+
+        /* ================= MOBILE NAVBAR ================= */
+
+        const menuToggle = document.getElementById("menuToggle");
+        const navMenu = document.querySelector(".nav-menu");
+
+        menuToggle.addEventListener("click", () => {
+
+            navMenu.classList.toggle("open");
+
+            menuToggle.innerHTML =
+                navMenu.classList.contains("open")
+                    ? '<i class="fas fa-xmark"></i>'
+                    : '<i class="fas fa-bars"></i>';
+
+        });
+
+
+        /* Close mobile menu after clicking */
+
+        document.querySelectorAll(".nav-link").forEach(link => {
+
+            link.addEventListener("click", () => {
+
+                navMenu.classList.remove("open");
+
+                menuToggle.innerHTML =
+                    '<i class="fas fa-bars"></i>';
+
+            });
+
+        });
+
+
+
+        /* ================= ACTIVE NAV LINK ================= */
+
+        const sections =
+            document.querySelectorAll("section");
+
+        const navLinks =
+            document.querySelectorAll(".nav-link");
+
+
+        window.addEventListener("scroll", () => {
+
+            let current = "";
+
+            sections.forEach(section => {
+
+                const sectionTop =
+                    section.offsetTop - 150;
+
+                const sectionHeight =
+                    section.offsetHeight;
+
+                if (
+                    window.scrollY >= sectionTop &&
+                    window.scrollY < sectionTop + sectionHeight
+                ) {
+
+                    current = section.getAttribute("id");
+
+                }
+
+            });
+
+
+            navLinks.forEach(link => {
+
+                link.classList.remove("active");
+
+                if (
+                    link.getAttribute("href") === "#" + current
+                ) {
+
+                    link.classList.add("active");
+
+                }
+
+            });
+
+        });
+
+
+
+        /* ================= NAVBAR BACKGROUND ================= */
+
+        const navbar =
+            document.getElementById("navbar");
+
+
+        window.addEventListener("scroll", () => {
+
+            if (window.scrollY > 50) {
+
+                navbar.classList.add("scrolled");
+
+            } else {
+
+                navbar.classList.remove("scrolled");
+
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>
+
